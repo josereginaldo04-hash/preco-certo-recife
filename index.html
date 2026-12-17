@@ -39,7 +39,7 @@ a{color:#14532d;font-weight:700}
 <div class="card"><h3>🔵 Supermercado Iguaçu — Ipsep</h3><p>R. Jean Emile Favre, 1322 · 7h às 21h, domingo até 14h. Sem encarte online: promoção na loja.</p></div>
 <div class="card"><h3>🟣 Qualipreço — Ipsep</h3><p>Mercado do bairro. Sem encarte online: promoção na loja.</p></div>
 <h2>🎄 Ceia de Natal</h2>
-<div class="card aviso"><p>Ceia pra 8 pessoas sai em média <b>R$ 591</b> — no atacarejo cai pra <b>R$ 488</b>, economia de mais de R$ 100.</p>
+<div class="card aviso"><img src="imagens/panetone.jpg" alt="Panetone fatiado" style="width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:10px"><p>Ceia pra 8 pessoas sai em média <b>R$ 591</b> — no atacarejo cai pra <b>R$ 488</b>, economia de mais de R$ 100.</p>
 <p>⚠️ Peru: pague por quilo com atenção — já apareceu a R$ 51,99/kg em Recife; a média é perto de R$ 37,71/kg.</p>
 <p>Panetone subiu ~11,70% este ano: marca própria do mercado costuma sair bem mais barato.</p>
 <p>🎁 Novo Atacarejo: revista de Natal com +100 itens em promoção e cashback.</p></div>
@@ -58,7 +58,7 @@ a{color:#14532d;font-weight:700}
 <select id="ordem"><option value="eco">Maior economia R$</option><option value="barato">Menor preço</option><option value="dif">Maior diferença</option></select></div>
 
 <h2>💰 Preços nos mercados</h2>
-<p>Menor e maior preço encontrados, com o mercado do menor preço.</p>
+<p>Menor e maior preço encontrados, com o mercado do menor preço. Fotos ilustrativas de cada produto: confira a marca e o preço no encarte e na prateleira.</p>
 <div class="grid" id="lista"></div>
 
 <h2>🧾 Minha lista de compras</h2>
@@ -78,7 +78,7 @@ var ITENS=[
 {n:"Óleo de soja 900ml",menor:8.39,maior:9.99,onde:"📍 Atacadão Prazeres",emoji:"🫗",img:"imagens/oleo.jpg"},
 {n:"Leite em pó integral 200g",menor:5.98,maior:7.19,onde:"📍 Novo Atacarejo",emoji:"🥛",img:"imagens/leite-po.jpg"},
 {n:"Farinha de mandioca fina (kg)",menor:2.98,maior:3.99,onde:"📍 Novo Atacarejo",emoji:"🌾",img:"imagens/farinha.jpg"},
-{n:"Flocão de milho 500g (cuscuz)",menor:1.09,maior:1.79,onde:"📍 Atacadão Prazeres",emoji:"🌽"},
+{n:"Flocão de milho 500g (cuscuz)",menor:1.09,maior:1.79,onde:"📍 Atacadão Prazeres",emoji:"🌽",img:"imagens/flocao-milho.jpg"},
 {n:"Vinagre de álcool 500ml",menor:1.59,maior:2.29,onde:"📍 Atacadão Prazeres",emoji:"🍶",img:"imagens/vinagre.jpg"},
 {n:"Macarrão espaguete 500g",menor:1.79,maior:2.39,onde:"📍 Assaí Piedade",emoji:"🍝",img:"imagens/macarrao.jpg"},
 {n:"Bolacha cream cracker 400g",menor:3.39,maior:4.89,onde:"📍 Assaí Piedade",emoji:"🍪",img:"imagens/cream-cracker.jpg"},
@@ -89,11 +89,11 @@ var ITENS=[
 {n:"Laranja pera (kg)",menor:1.39,maior:3.59,onde:"📍 Assaí Piedade",emoji:"🍊",img:"imagens/laranja.jpg"},
 {n:"Banana pacovan/prata (kg)",menor:1.25,maior:7.99,onde:"📍 Novo Atacarejo",emoji:"🍌",img:"imagens/banana.jpg"},
 {n:"Limão taiti (kg)",menor:10.49,maior:15.99,onde:"📍 Atacadão Prazeres",emoji:"🍋",img:"imagens/limao.jpg"},
-{n:"Alho a granel (kg)",menor:18.85,maior:59.90,onde:"📍 Região Metropolitana",emoji:"🧄",img:"imagens/alho.jpg"},
+{n:"Alho a granel (kg)",menor:18.85,maior:59.90,onde:"📍 Confira na prateleira",emoji:"🧄",img:"imagens/alho.jpg"},
 {n:"Sabão em pó 500g",menor:1.45,maior:3.89,onde:"📍 Assaí Piedade",emoji:"🧼",img:"imagens/sabao-po.jpg"},
 {n:"Sabão em barra 5x180g (900g)",menor:6.95,maior:11.99,onde:"📍 Assaí Piedade",emoji:"🧼",img:"imagens/sabao-barra.jpg"},
 {n:"Água sanitária 1L",menor:1.78,maior:2.69,onde:"📍 Novo Atacarejo",emoji:"🧴",img:"imagens/agua-sanitaria.jpg"},
-{n:"Papel higiênico folha simples 4 rolos 30m",menor:2.95,maior:9.49,onde:"📍 Região Metropolitana",emoji:"🧻",img:"imagens/papel-higienico.jpg"},
+{n:"Papel higiênico folha simples 4 rolos 30m",menor:2.95,maior:9.49,onde:"📍 Confira na prateleira",emoji:"🧻",img:"imagens/papel-higienico.jpg"},
 {n:"Ovos brancos 20 unidades",menor:9.99,maior:14.99,onde:"📍 Assaí Piedade",emoji:"🥚",img:"imagens/ovos.jpg"},
 {n:"Frango inteiro congelado (kg)",menor:8.49,maior:11.99,onde:"📍 Atacadão Prazeres",emoji:"🍗",img:"imagens/frango.jpg"},
 {n:"Carne moída patinho (kg)",menor:29.90,maior:39.90,onde:"📍 Novo Atacarejo",emoji:"🥩",img:"imagens/carne.jpg"},
