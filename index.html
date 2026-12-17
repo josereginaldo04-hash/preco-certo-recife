@@ -1,0 +1,64 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preço Certo Recife — onde a compra sai mais barata</title>
+<meta name="description" content="Preços da cesta básica na Região Metropolitana do Recife, com base na pesquisa do Procon-PE: menor e maior preço de cada produto.">
+<meta name="theme-color" content="#14532d">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f7f5ef;color:#1c2420}
+header{background:#14532d;color:#fff;padding:28px 18px;text-align:center}
+header h1{margin:0;font-size:32px}header p{margin:8px 0 0;opacity:.92}
+.wrap{max-width:900px;margin:0 auto;padding:18px}
+.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.big{font-size:34px;font-weight:800;color:#14532d}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.grid{grid-template-columns:1fr 1fr}.big{font-size:26px}}
+.item{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.item h3{margin:0 0 6px;font-size:16px}
+.menor{color:#15803d;font-weight:800;font-size:20px}
+.maior{color:#b91c1c;text-decoration:line-through}
+.dif{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:700;margin-top:6px}
+h2{margin:26px 0 10px}
+input{width:100%;padding:14px;border:1px solid #d6d3cd;border-radius:12px;font-size:16px}
+footer{padding:24px 18px;text-align:center;color:#5b665f;font-size:14px}
+a{color:#14532d}
+.aviso{background:#fff7ed;border:1px solid #fed7aa}
+</style></head><body>
+<header><h1>🛒 Preço Certo Recife</h1><p>Onde a compra do mês sai mais barata na Região Metropolitana</p></header>
+<div class="wrap">
+<div class="card"><div>Cesta básica média — novembro de 2026</div><div class="big">R$ 780,63</div>
+<p>Caiu R$ 3,55 em relação a outubro (R$ 784,18), mas ainda compromete <b>48,16%</b> do salário mínimo de R$ 1.621.</p>
+<p>Pesquisa do <b>Procon-PE</b>, de 23 a 30 de novembro, em Recife, Camaragibe, Jaboatão dos Guararapes, Olinda e Paulista: 27 produtos de alimentação, limpeza e higiene.</p></div>
+<div class="card aviso"><b>Pesquisar vale dinheiro:</b> o mesmo produto chegou a custar mais de <b>260% mais caro</b> de um mercado para outro.</div>
+<input id="busca" placeholder="Buscar produto: banana, sabão, papel...">
+<h2>Maiores diferenças entre mercados</h2>
+<div class="grid" id="lista"></div>
+<h2>Produtos que ficaram mais baratos</h2>
+<div class="grid" id="quedas"></div>
+<div class="card"><h3>Como usar</h3><p>Antes da compra do mês, confira aqui onde a diferença é maior e monte sua lista. Preço muda toda semana: confirme na prateleira.</p>
+<p>Fonte: Procon-PE — <a href="https://www.procon.pe.gov.br">procon.pe.gov.br</a>. Atualizamos quando sai a pesquisa do mês.</p></div>
+</div>
+<footer>Preço Certo Recife · informação pública do Procon-PE, sem pedir cadastro nem pagamento.</footer>
+<script>
+var ITENS=[
+{n:"Sabão em pó 500g",menor:1.89,maior:6.88,dif:"264% de diferença"},
+{n:"Banana pacovan/prata (kg)",menor:2.79,maior:9.49,dif:"240% de diferença"},
+{n:"Papel higiênico 4 rolos 30m",menor:2.95,maior:9.49,dif:"222% de diferença"},
+{n:"Alho (kg)",menor:18.85,maior:59.90,dif:"218% de diferença"},
+{n:"Sabão em barra 5 unidades",menor:6.95,maior:19.44,dif:"180% de diferença"}
+];
+var QUEDAS=[
+{n:"Biscoito maisena 350g",de:6.00,para:5.29,dif:"caiu 11,79%"},
+{n:"Fubá 500g",de:1.76,para:1.57,dif:"caiu 10,91%"},
+{n:"Creme dental 70-90g",de:3.25,para:2.88,dif:"caiu 11,49%"},
+{n:"Sabonete 90-100g",de:2.42,para:2.09,dif:"caiu 13,60%"}
+];
+function brl(v){return "R$ "+v.toFixed(2).replace(".",",")}
+function render(q){
+ q=(q||"").toLowerCase();
+ document.getElementById("lista").innerHTML=ITENS.filter(function(i){return i.n.toLowerCase().includes(q)}).map(function(i){
+  return '<div class="item"><h3>'+i.n+'</h3><div class="menor">'+brl(i.menor)+'</div><div>mais caro: <span class="maior">'+brl(i.maior)+'</span></div><span class="dif">'+i.dif+'</span></div>'}).join("")||"<p>Nenhum produto com esse nome nesta pesquisa.</p>";
+ document.getElementById("quedas").innerHTML=QUEDAS.filter(function(i){return i.n.toLowerCase().includes(q)}).map(function(i){
+  return '<div class="item"><h3>'+i.n+'</h3><div class="menor">'+brl(i.para)+'</div><div>antes: <span class="maior">'+brl(i.de)+'</span></div><span class="dif">'+i.dif+'</span></div>'}).join("");
+}
+document.getElementById("busca").addEventListener("input",function(e){render(e.target.value)});
+render("");
+</script></body></html>
