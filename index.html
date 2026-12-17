@@ -1,59 +1,83 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Preço Certo Recife — onde a compra sai mais barata</title>
-<meta name="description" content="Preços da cesta básica na Região Metropolitana do Recife, com base na pesquisa do Procon-PE: menor e maior preço de cada produto.">
+<meta name="description" content="Preços da cesta básica e do Natal na Região Metropolitana do Recife: menor e maior preço, economia e lista de compras.">
 <meta name="theme-color" content="#14532d">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f7f5ef;color:#1c2420}
-header{background:#14532d;color:#fff;padding:28px 18px;text-align:center}
-header h1{margin:0;font-size:32px}header p{margin:8px 0 0;opacity:.92}
-.wrap{max-width:900px;margin:0 auto;padding:18px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f3f6f0;color:#16211a}
+header{background:linear-gradient(135deg,#14532d,#166534 55%,#b45309);color:#fff;padding:34px 18px 26px;text-align:center}
+header h1{margin:0;font-size:34px}header p{margin:8px 0 0;opacity:.95}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.stat{background:rgba(255,255,255,.16);border-radius:14px;padding:10px 14px;min-width:105px}
+.stat b{display:block;font-size:20px}
+.wrap{max-width:960px;margin:0 auto;padding:18px}
 .card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
-.big{font-size:34px;font-weight:800;color:#14532d}
+.big{font-size:36px;font-weight:800;color:#14532d}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:640px){.grid{grid-template-columns:1fr 1fr}.big{font-size:26px}}
-.item{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-.item h3{margin:0 0 6px;font-size:16px}
-.menor{color:#15803d;font-weight:800;font-size:20px}
+@media(max-width:640px){.grid{grid-template-columns:1fr 1fr}header h1{font-size:28px}.big{font-size:28px}.item h3{font-size:14px}}
+.item{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 8px rgba(0,0,0,.05);display:flex;flex-direction:column;gap:4px}
+.item h3{margin:0;font-size:16px}
+.menor{color:#15803d;font-weight:800;font-size:22px}
 .maior{color:#b91c1c;text-decoration:line-through}
-.dif{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:700;margin-top:6px}
-h2{margin:26px 0 10px}
-input{width:100%;padding:14px;border:1px solid #d6d3cd;border-radius:12px;font-size:16px}
+.eco{color:#14532d;font-weight:700}
+.dif{align-self:flex-start;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:700}
+h2{margin:28px 0 10px}
+input,select{width:100%;padding:14px;border:1px solid #cfd8cf;border-radius:12px;font-size:16px;background:#fff}
+.row{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+button{background:#14532d;color:#fff;border:0;border-radius:12px;padding:12px 16px;font-size:15px;font-weight:700;cursor:pointer}
+button.sec{background:#e7efe7;color:#14532d}
+.add{margin-top:auto;padding:9px}
+.aviso{background:#fff7ed;border:1px solid #fed7aa}
+.lista li{margin:6px 0}
 footer{padding:24px 18px;text-align:center;color:#5b665f;font-size:14px}
 a{color:#14532d}
-.aviso{background:#fff7ed;border:1px solid #fed7aa}
+.barra{height:10px;background:#e5e7eb;border-radius:999px;overflow:hidden}.barra i{display:block;height:100%;background:#16a34a}
 </style></head><body>
-<header><h1>🛒 Preço Certo Recife</h1><p>Onde a compra do mês sai mais barata na Região Metropolitana</p></header>
+<header><h1>🛒 Preço Certo Recife</h1><p>Preço barato mostrando de onde é — Região Metropolitana do Recife</p>
+<div class="stats"><div class="stat"><b>R$ 780,63</b>cesta de novembro</div><div class="stat"><b>264%</b>maior diferença</div><div class="stat"><b>27</b>produtos pesquisados</div><div class="stat"><b>5</b>cidades da RMR</div></div></header>
 <div class="wrap">
 <div class="card"><div>Cesta básica média — novembro de 2026</div><div class="big">R$ 780,63</div>
 <p>Caiu R$ 3,55 em relação a outubro (R$ 784,18), mas ainda compromete <b>48,16%</b> do salário mínimo de R$ 1.621.</p>
-<p>Pesquisa do <b>Procon-PE</b>, de 23 a 30 de novembro, em Recife, Camaragibe, Jaboatão dos Guararapes, Olinda e Paulista: 27 produtos de alimentação, limpeza e higiene.</p></div>
-<div class="card aviso"><b>Pesquisar vale dinheiro:</b> o mesmo produto chegou a custar mais de <b>260% mais caro</b> de um mercado para outro.</div>
-<input id="busca" placeholder="Buscar produto: banana, sabão, papel...">
+<div class="barra"><i style="width:48%"></i></div><p>Quase metade do salário mínimo só na cesta.</p>
+<p>Fonte: pesquisa do <b>Procon-PE</b>, 23 a 30 de novembro, em Recife, Camaragibe, Jaboatão dos Guararapes, Olinda e Paulista.</p></div>
+
+<div class="row"><input id="busca" placeholder="Buscar: banana, sabão, panetone...">
+<select id="ordem"><option value="dif">Maior diferença</option><option value="barato">Menor preço</option><option value="eco">Maior economia R$</option></select></div>
+
+<h2>🎄 Especial de Natal 2026</h2>
+<div class="card"><p>Ceia para 8 pessoas (16 itens): média <b>R$ 591,14</b> — <b>R$ 487,65 no atacarejo</b>, R$ 568,80 no supermercado, R$ 601,16 no aplicativo (InfoPrice, novembro/2026). No atacarejo a economia passa de <b>R$ 100</b>.</p>
+<p>Peru em Recife já apareceu a <b>R$ 51,99/kg</b>; média nacional <b>R$ 37,71/kg</b>. Olhe o preço por quilo.</p></div>
+<div class="grid" id="natal"></div>
+<div class="card aviso"><b>Dica:</b> panetone subiu ~11,70% (FIPE). Marca própria do mercado costuma sair bem mais barata que a de grife.</div>
+
 <h2>Maiores diferenças entre mercados</h2>
 <div class="grid" id="lista"></div>
-<h2>🎄 Especial de Natal 2026</h2>
-<div class="card"><p>Ceia para 8 pessoas (16 itens) custou em média <b>R$ 591,14</b> na pesquisa InfoPrice de novembro de 2026 — <b>R$ 487,65 no atacarejo</b>, R$ 568,80 no supermercado e R$ 601,16 no aplicativo. Comprar no atacarejo economiza mais de R$ 100 na mesma ceia.</p>
-<p>Em Recife circulou peru gigante a <b>R$ 51,99/kg</b>; o quilo médio nacional ficou em <b>R$ 37,71</b>. Confira o preço por quilo antes de pegar a peça.</p></div>
-<div class="grid">
-<div class="item"><h3>Panetone/Chocotone 400g — RioMar Recife</h3><div class="menor">R$ 25,90</div><div>Empório Panettone Bauducco, Piso L1</div></div>
-<div class="item"><h3>Panetone na lata 750g — RioMar Recife</h3><div class="menor">R$ 74,99</div><div>Pra presentear</div></div>
-<div class="item"><h3>Cesta natalina — RioMar Recife</h3><div class="menor">R$ 149,99</div><div>Pronta pra presentear</div></div>
-<div class="item"><h3>Queijo do Reino — RioMar Recife</h3><div class="menor">a partir de R$ 123,99</div><div>Clássico da ceia pernambucana</div></div>
-</div>
-<div class="card aviso"><b>Dica de fim de ano:</b> panetone subiu cerca de 11,70% na cesta FIPE. Marca própria do mercado costuma sair bem mais barata que a de grife.</div>
+
 <h2>Produtos que ficaram mais baratos</h2>
 <div class="grid" id="quedas"></div>
-<div class="card"><h3>Como usar</h3><p>Antes da compra do mês, confira aqui onde a diferença é maior e monte sua lista. Preço muda toda semana: confirme na prateleira.</p>
-<p>Fonte: Procon-PE — <a href="https://www.procon.pe.gov.br">procon.pe.gov.br</a>. Atualizamos quando sai a pesquisa do mês.</p></div>
+
+<h2>🧾 Minha lista de compras</h2>
+<div class="card"><p>Toque em “+ Lista” nos produtos. Aqui soma pelo <b>menor preço</b> e mostra quanto você economiza contra o maior.</p>
+<ul class="lista" id="minhalista"><li>Nenhum item ainda.</li></ul>
+<p id="total"></p>
+<button onclick="copiar()">Copiar lista pro WhatsApp</button> <button class="sec" onclick="limpar()">Limpar</button></div>
+
+<div class="card"><h3>Como usar</h3><p>Antes da compra do mês, confira onde a diferença é maior, monte a lista e confirme na prateleira — preço muda toda semana.</p>
+<p>Fonte: Procon-PE — <a href="https://www.procon.pe.gov.br">procon.pe.gov.br</a> · InfoPrice · RioMar Recife. Atualizamos a cada pesquisa nova.</p></div>
 </div>
-<footer>Preço Certo Recife · informação pública do Procon-PE, sem pedir cadastro nem pagamento.</footer>
+<footer>Preço Certo Recife · informação pública, sem cadastro e sem pagamento.</footer>
 <script>
 var ITENS=[
-{n:"Sabão em pó 500g",menor:1.89,maior:6.88,dif:"264% de diferença"},
-{n:"Banana pacovan/prata (kg)",menor:2.79,maior:9.49,dif:"240% de diferença"},
-{n:"Papel higiênico 4 rolos 30m",menor:2.95,maior:9.49,dif:"222% de diferença"},
-{n:"Alho (kg)",menor:18.85,maior:59.90,dif:"218% de diferença"},
-{n:"Sabão em barra 5 unidades",menor:6.95,maior:19.44,dif:"180% de diferença"}
+{n:"Sabão em pó 500g",menor:1.89,maior:6.88,cat:"Limpeza"},
+{n:"Banana pacovan/prata (kg)",menor:2.79,maior:9.49,cat:"Alimentação"},
+{n:"Papel higiênico 4 rolos 30m",menor:2.95,maior:9.49,cat:"Higiene"},
+{n:"Alho (kg)",menor:18.85,maior:59.90,cat:"Alimentação"},
+{n:"Sabão em barra 5 unidades",menor:6.95,maior:19.44,cat:"Limpeza"}
+];
+var NATAL=[
+{n:"Panetone/Chocotone 400g",menor:25.90,maior:null,onde:"RioMar Recife — Empório Bauducco, Piso L1"},
+{n:"Panetone na lata 750g",menor:74.99,maior:null,onde:"RioMar Recife — pra presentear"},
+{n:"Cesta natalina pronta",menor:149.99,maior:null,onde:"RioMar Recife"},
+{n:"Queijo do Reino",menor:123.99,maior:null,onde:"RioMar Recife — a partir de"}
 ];
 var QUEDAS=[
 {n:"Biscoito maisena 350g",de:6.00,para:5.29,dif:"caiu 11,79%"},
@@ -61,14 +85,39 @@ var QUEDAS=[
 {n:"Creme dental 70-90g",de:3.25,para:2.88,dif:"caiu 11,49%"},
 {n:"Sabonete 90-100g",de:2.42,para:2.09,dif:"caiu 13,60%"}
 ];
+var lista=[];
 function brl(v){return "R$ "+v.toFixed(2).replace(".",",")}
-function render(q){
- q=(q||"").toLowerCase();
- document.getElementById("lista").innerHTML=ITENS.filter(function(i){return i.n.toLowerCase().includes(q)}).map(function(i){
-  return '<div class="item"><h3>'+i.n+'</h3><div class="menor">'+brl(i.menor)+'</div><div>mais caro: <span class="maior">'+brl(i.maior)+'</span></div><span class="dif">'+i.dif+'</span></div>'}).join("")||"<p>Nenhum produto com esse nome nesta pesquisa.</p>";
+function card(i,idx,tipo){
+ var dif=i.maior?Math.round((i.maior/i.menor-1)*100)+"% de diferença":"";
+ var eco=i.maior?'<div class="eco">Economiza '+brl(i.maior-i.menor)+'</div>':"";
+ var maior=i.maior?'<div>mais caro: <span class="maior">'+brl(i.maior)+'</span></div>':"";
+ var onde=i.onde?'<div>'+i.onde+'</div>':(i.cat?'<div>'+i.cat+' · RMR</div>':"");
+ return '<div class="item"><h3>'+i.n+'</h3><div class="menor">'+brl(i.menor)+'</div>'+maior+eco+onde+(dif?'<span class="dif">'+dif+'</span>':"")+'<button class="add" onclick="add(\''+tipo+'\','+idx+')">+ Lista</button></div>';
+}
+function render(){
+ var q=document.getElementById("busca").value.toLowerCase(), o=document.getElementById("ordem").value;
+ var itens=ITENS.map(function(i,idx){return{i:i,idx:idx}}).filter(function(x){return x.i.n.toLowerCase().includes(q)});
+ itens.sort(function(a,b){return o==="barato"?a.i.menor-b.i.menor:o==="eco"?(b.i.maior-b.i.menor)-(a.i.maior-a.i.menor):(b.i.maior/b.i.menor)-(a.i.maior/a.i.menor)});
+ document.getElementById("lista").innerHTML=itens.map(function(x){return card(x.i,x.idx,"itens")}).join("")||"<p>Nenhum produto com esse nome.</p>";
+ document.getElementById("natal").innerHTML=NATAL.map(function(i,idx){return{i:i,idx:idx}}).filter(function(x){return x.i.n.toLowerCase().includes(q)}).map(function(x){return card(x.i,x.idx,"natal")}).join("");
  document.getElementById("quedas").innerHTML=QUEDAS.filter(function(i){return i.n.toLowerCase().includes(q)}).map(function(i){
   return '<div class="item"><h3>'+i.n+'</h3><div class="menor">'+brl(i.para)+'</div><div>antes: <span class="maior">'+brl(i.de)+'</span></div><span class="dif">'+i.dif+'</span></div>'}).join("");
 }
-document.getElementById("busca").addEventListener("input",function(e){render(e.target.value)});
-render("");
+function add(tipo,idx){lista.push(tipo==="natal"?NATAL[idx]:ITENS[idx]);mostrar()}
+function mostrar(){
+ var ul=document.getElementById("minhalista");
+ if(!lista.length){ul.innerHTML="<li>Nenhum item ainda.</li>";document.getElementById("total").textContent="";return}
+ ul.innerHTML=lista.map(function(i){return "<li>"+i.n+" — "+brl(i.menor)+"</li>"}).join("");
+ var t=lista.reduce(function(s,i){return s+i.menor},0), e=lista.reduce(function(s,i){return s+(i.maior?i.maior-i.menor:0)},0);
+ document.getElementById("total").innerHTML="<b>Total pelo menor preço: "+brl(t)+"</b>"+(e?" · economia de "+brl(e)+" contra o maior preço":"");
+}
+function copiar(){
+ var txt="Minha lista — Preço Certo Recife\n"+lista.map(function(i){return "• "+i.n+" — "+brl(i.menor)}).join("\n");
+ if(navigator.clipboard)navigator.clipboard.writeText(txt);
+ alert("Lista copiada. Cole no WhatsApp.");
+}
+function limpar(){lista=[];mostrar()}
+document.getElementById("busca").addEventListener("input",render);
+document.getElementById("ordem").addEventListener("change",render);
+render();mostrar();
 </script></body></html>
