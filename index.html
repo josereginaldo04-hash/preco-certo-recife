@@ -87,13 +87,13 @@ var ITENS=[
 {n:"Margarina com sal 250g",menor:3.19,maior:4.29,onde:"📍 Assaí Piedade",emoji:"🧈"},
 {n:"Maçã gala nacional (kg)",menor:4.49,maior:13.99,onde:"📍 Assaí Piedade",emoji:"🍎"},
 {n:"Laranja pera (kg)",menor:1.39,maior:3.59,onde:"📍 Assaí Piedade",emoji:"🍊"},
-{n:"Banana pacovan/prata (kg)",menor:1.25,maior:7.99,onde:"📍 Novo Atacarejo",emoji:"🍌"},
+{n:"Banana pacovan/prata (kg)",menor:1.25,maior:7.99,onde:"📍 Novo Atacarejo",emoji:"🍌",img:"imagens/banana.jpg"},
 {n:"Limão taiti (kg)",menor:10.49,maior:15.99,onde:"📍 Atacadão Prazeres",emoji:"🍋"},
-{n:"Alho a granel (kg)",menor:18.85,maior:59.90,onde:"📍 Região Metropolitana",emoji:"🧄"},
-{n:"Sabão em pó 500g",menor:1.45,maior:3.89,onde:"📍 Assaí Piedade",emoji:"🧼"},
-{n:"Sabão em barra 5x180g (900g)",menor:6.95,maior:11.99,onde:"📍 Assaí Piedade",emoji:"🧼"},
+{n:"Alho a granel (kg)",menor:18.85,maior:59.90,onde:"📍 Região Metropolitana",emoji:"🧄",img:"imagens/alho.jpg"},
+{n:"Sabão em pó 500g",menor:1.45,maior:3.89,onde:"📍 Assaí Piedade",emoji:"🧼",img:"imagens/sabao-po.jpg"},
+{n:"Sabão em barra 5x180g (900g)",menor:6.95,maior:11.99,onde:"📍 Assaí Piedade",emoji:"🧼",img:"imagens/sabao-barra.jpg"},
 {n:"Água sanitária 1L",menor:1.78,maior:2.69,onde:"📍 Novo Atacarejo",emoji:"🧴"},
-{n:"Papel higiênico folha simples 4 rolos 30m",menor:2.95,maior:9.49,onde:"📍 Região Metropolitana",emoji:"🧻"},
+{n:"Papel higiênico folha simples 4 rolos 30m",menor:2.95,maior:9.49,onde:"📍 Região Metropolitana",emoji:"🧻",img:"imagens/papel-higienico.jpg"},
 {n:"Ovos brancos 20 unidades",menor:9.99,maior:14.99,onde:"📍 Assaí Piedade",emoji:"🥚"},
 {n:"Frango inteiro congelado (kg)",menor:8.49,maior:11.99,onde:"📍 Atacadão Prazeres",emoji:"🍗"},
 {n:"Carne moída patinho (kg)",menor:29.90,maior:39.90,onde:"📍 Novo Atacarejo",emoji:"🥩"},
@@ -116,7 +116,7 @@ function render(){
  var itens=ITENS.map(function(i,idx){return{i:i,idx:idx}}).filter(function(x){return x.i.n.toLowerCase().includes(q)});
  itens.sort(function(a,b){return o==="barato"?a.i.menor-b.i.menor:o==="dif"?(b.i.maior/b.i.menor)-(a.i.maior/a.i.menor):(b.i.maior-b.i.menor)-(a.i.maior-a.i.menor)});
  document.getElementById("lista").innerHTML=itens.map(function(x){var i=x.i;
-  return '<div class="item"><div style="font-size:40px;text-align:center;padding:8px">'+i.emoji+'</div>'+'<h3>'+i.n+'</h3><div class="menor">'+brl(i.menor)+'</div><div>mais caro: <span class="maior">'+brl(i.maior)+'</span></div><div class="eco">Economiza '+brl(i.maior-i.menor)+'</div><span class="tag">'+i.onde+'</span><button class="add" onclick="add('+x.idx+')">+ Lista</button></div>'}).join("")||"<p>Nenhum produto com esse nome.</p>";
+  return '<div class="item">'+(i.img?'<img src="'+i.img+'" alt="'+i.n+'">':'<img src="imagens/capa-mercado.jpg" alt="'+i.n+'">')+'<h3>'+i.n+'</h3><div class="menor">'+brl(i.menor)+'</div><div>mais caro: <span class="maior">'+brl(i.maior)+'</span></div><div class="eco">Economiza '+brl(i.maior-i.menor)+'</div><span class="tag">'+i.onde+'</span><button class="add" onclick="add('+x.idx+')">+ Lista</button></div>'}).join("")||"<p>Nenhum produto com esse nome.</p>";
 }
 function add(idx){lista.push(ITENS[idx]);mostrar()}
 function mostrar(){
